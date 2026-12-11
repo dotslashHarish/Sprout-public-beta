@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Find "Sprout on <your Mac>" on the local network. -->
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_sprout._tcp</string>
+	</array>
+	<!-- Sprout on your Mac speaks plain HTTP on your own network (and localhost on the Mac). -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<!-- iPhone: Face ID lock. -->
+	<key>NSFaceIDUsageDescription</key>
+	<string>Sprout uses Face ID to keep your budget and bank details private.</string>
+	<!-- iPhone: background refresh pulls new bank transactions about every 6 hours. -->
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>local.sprout.public.refresh</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+	</array>
+</dict>
+</plist>

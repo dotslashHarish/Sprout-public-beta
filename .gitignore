@@ -1,0 +1,10 @@
+xcuserdata/
+.DS_Store
+DerivedData/
+build/
+.env
+*.pem
+sprout-setup.json
+sprout-transfer*.json
+GoogleService-Info.plist
+campus-cash/data/

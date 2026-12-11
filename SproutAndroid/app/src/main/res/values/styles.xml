@@ -1,0 +1,7 @@
+<resources>
+    <string name="log_cash">Log cash</string>
+    <color name="icon_bg">#0B1F14</color>
+    <style name="Theme.Sprout" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

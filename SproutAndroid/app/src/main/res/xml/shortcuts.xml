@@ -1,0 +1,5 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="logcash" android:icon="@drawable/ic_leaf" android:shortcutShortLabel="@string/log_cash">
+        <intent android:action="local.sprout.LOG_CASH" android:targetPackage="local.sprout.budget" android:targetClass="local.sprout.budget.MainActivity" />
+    </shortcut>
+</shortcuts>
